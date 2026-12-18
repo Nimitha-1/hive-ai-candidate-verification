@@ -1,0 +1,12 @@
+**
+!app/
+!app/**/*.py
+!frontend/
+!frontend/hive/
+!frontend/hive/**
+!serve_demo.py
+!requirements.txt
+**/node_modules/
+**/dist/
+**/.env*
+**/*.db*

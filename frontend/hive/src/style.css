@@ -1,0 +1,43 @@
+@import "tailwindcss";
+body{margin:0;background:#f4f6fb;color:#10223d;font:16px/1.52 "Segoe UI",sans-serif}
+header,.line,form{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+header{background:#fff;padding:16px 6%;justify-content:start;border-bottom:1px solid #dce3ed;font-size:14px}
+header span{border-left:1px solid #dce3ed;padding-left:15px}header small{margin-left:auto}
+strong{font:bold 28px Georgia;letter-spacing:-1px}main{width:min(92%,1040px);margin:6vh auto}
+.login{max-width:570px;margin-top:15vh}.chat{max-width:750px}
+h1{font:normal clamp(34px,4vw,50px)/1.15 Georgia;letter-spacing:-1.5px;margin:10px 0}
+.login h1{font-size:36px}h2{font:bold 23px Georgia;letter-spacing:-.5px}
+small,p{color:#51627a}small{display:block;font-size:13px}.eyebrow{color:#80520b;font-size:12px;letter-spacing:1.8px;font-weight:700}
+button,a{border-radius:11px;padding:11px 18px;background:#153055;color:white;font-size:15px;font-weight:600;cursor:pointer}
+button:hover,a:hover{filter:brightness(.93)}button:disabled{opacity:.6;cursor:default}.plain{background:#e9eff8;color:#173258}
+.layout{display:grid;grid-template-columns:minmax(210px,29%) 1fr;gap:24px;margin-top:30px}
+nav button{width:100%;display:block;color:#112745;background:transparent;text-align:left;margin-bottom:6px;padding:18px}
+nav button[aria-pressed=true]{background:#ffeab6}
+article{min-width:0}
+section{background:white;border:1px solid #dce3ed;border-radius:22px;padding:clamp(18px,3vw,32px);margin-bottom:18px;box-shadow:0 3px 15px #20382e04}
+section h2+p{margin-top:12px}
+.field{border-top:1px solid #e4eaf3;margin-top:14px;padding-top:14px;overflow-wrap:anywhere}
+.good,.needs{font-size:13px;border-radius:20px;padding:4px 13px;color:#144e47;background:#e1f3ed;text-transform:capitalize}.needs{color:#855015;background:#fff1d7}
+.invite{background:#fff7e5;border-radius:12px;margin:18px 0;padding:16px}
+.chat section{margin-top:28px}.flow{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:14px}
+.flow>div{max-width:92%;background:#eef2f8;border-radius:5px 18px 18px 18px;padding:12px 18px;white-space:pre-wrap;overflow-wrap:anywhere}
+.flow .candidate{align-self:flex-end;background:#16345d;color:white;border-radius:18px 5px 18px 18px}
+.flow small{font-size:12px;font-weight:700;margin-bottom:3px}.candidate small{color:#cddff8}
+.reply{margin-top:24px;border-top:1px solid #dee7df;padding:20px 0 5px}
+input{flex:1;min-width:0;border:1px solid #a9beb0;padding:12px;border-radius:10px;outline-color:#20508c}
+[role=alert]{color:#943320;margin-top:18px}
+@media(max-width:680px){.layout{display:block}nav{display:flex;overflow:auto;margin-bottom:12px}nav button{min-width:155px;padding:12px}header small{width:100%}main{margin:24px auto}form{gap:7px}}
+
+header{background:#10223d;color:white;border:0}header small{color:#d9e5f7}header span{border-color:#485c79}
+strong{font:750 26px/1.15 "Segoe UI",sans-serif;letter-spacing:-1px}em{font-style:normal;color:#ffbf3e}
+h1,h2{font-family:"Segoe UI",sans-serif;font-weight:650}.login h1{margin:18px 0 22px;font-size:clamp(34px,4vw,44px)}
+.login section{border-top:5px solid #ffbd39;box-shadow:0 16px 50px #16284510}
+form button,.invite a,.reply button:first-child{color:#10223d;background:#ffbd39}
+nav button[aria-pressed=true]{box-shadow:inset 4px 0 #e89b0a}
+
+.editor{margin-top:22px;border-top:4px solid #ffbf35}
+.editor form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+.editor label{font-weight:600;font-size:14px}
+.editor input{display:block;font-weight:400;width:100%;margin-top:6px}
+.editor form>p,.editor form>.line{grid-column:1/-1}
+@media(max-width:680px){.editor form{grid-template-columns:1fr}}

@@ -1,0 +1,12 @@
+SQLAlchemy==2.1.10
+email-validator==2.4.0
+fastapi==0.168.3
+httpx==0.29.0
+langgraph==1.3.4
+langgraph-checkpoint-sqlite==3.2.0
+openai==3.73.0
+phonenumbers==9.0.45
+pydantic==2.14.4
+python-dotenv==1.2.4
+starlette==1.10.0
+uvicorn==0.58.0
